@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+            <head>
+                <link rel="stylesheet" href="stylef.css">
+                <title>Form</title>
+            </head> 
+<body>
+<div class="container">
+    
+    <h1>Conference Registration</h1>
+    <p>Please book for your conference by filling the form below, specify the expected number joining the conference.</p>
+    <form action="/submit-registration" method="POST">
+        <!-- Text -->
+        <div class="form-group">
+            <label>Full Name <span class="required">*</span></label>
+            <div class="flex-row">
+                <div style="flex: 1;">
+                    <input type="text" name="first_name" required>
+                    <span class="sub-label">First Name</span>
+                </div>
+                <div style="flex: 1;">
+                    <input type="text" name="last_name" required>
+                    <span class="sub-label">Last Name</span>
+                </div>
+            </div>
+        </div>
+        <!-- Email -->
+        <div class="form-group">
+            <label>E-mail <span class="required">*</span></label>
+            <input type="email" name="user_email" placeholder="ex: myname@example.com" required>
+            <span class="sub-label">example@example.com</span>
+        </div>
+        <!-- Phone -->
+        <div class="form-group">
+            <label>Phone Number <span class="required">*</span></label>
+            <input type="tel" name="phone" placeholder="(000) 000-0000" required>
+        </div>
+        <!-- Number -->
+        <div class="form-group">
+            <label>Number of people attending <span class="required">*</span></label>
+            <input type="number" name="attendees_count" value="0" min="0" required>
+        </div>
+        <!-- Address -->
+        <div class="form-group">
+            <label>Address <span class="required">*</span></label>
+            <input type="text" name="street_address" required>
+            <span class="sub-label">Street Address</span>
+            <input type="text" name="street_address_2">
+            <span class="sub-label">Street Address Line 2</span>
+            <div class="flex-row">
+                <input type="text" name="city" placeholder="City">
+                <input type="text" name="state" placeholder="State / Province">
+            </div>
+        </div>
+        <div>
+                <input type="text" name="zip_code">
+                <span class="sub-label">Postal / Zip Code</span>
+    
+        </div>
+        <div class="info-box">
+            Payments are processed through PayPal. You may pay using an existing PayPal account, or any major credit card / debit card.
+        </div>
+        <!-- Checkbox -->
+        <div class="product-box">
+            <label>My Products</label>
+            <div class="form-group">
+                <input type="checkbox" name="product" value="member" id="p1">
+                <label for="p1" style="display: inline;">Conference Full-Access w/ Dinner (member) - <b>$125.00</b></label>
+            </div>
+            <div class="form-group">
+                <input type="checkbox" name="product" value="non-member" id="p2">
+                <label for="p2" style="display: inline;">Conference Full-Access w/ Dinner (non-member) - <b>$150.00</b></label>
+            </div>
+        </div>
+
+        <!-- Card -->
+        <div class="form-group">
+            <label>Payment Methods</label>
+            <input type="radio" name="payment" value="card" id="card" checked>
+            <label for="card" style="display: inline;">Debit or Credit Card</label><br>
+            <input type="radio" name="payment" value="paypal" id="paypal">
+            <label for="paypal" style="display: inline;">PayPal</label>
+        </div>
+        <!--  -->
+        <div class="form-group">
+            <label>How did you hear about us?</label>
+            <select name="source">
+                <option value="social_media">Social Media</option>
+                <option value="friend">From a Friend</option>
+                <option value="ads">Advertisement</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Special Requirements</label>
+            <textarea name="comments" rows="3" placeholder="Any dietary restrictions?"></textarea>
+        </div>
+        <!-- Submit -->
+        <input type="submit" class="submit-btn">
+
+    </form>
+</div>
+
+</body>
+</html>
